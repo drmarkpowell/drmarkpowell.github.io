@@ -90,7 +90,7 @@ Effortless discovery No more guessing what to ask Siri or hunting through search
 <h2 id="fully-accessible">Fully accessible</h2>
 <p>Comprehensive VoiceOver support ensures everyone can navigate by mood and discover great music.</p>
 <h2 id="privacy-first-tip-supported">Privacy-first, tip-supported</h2>
-<p>DJ Mood collects zero data. Your listening habits are yours alone. If you love the app, support development with an optional one-time tip.</p>
+<p>DJ Mood doesn&rsquo;t collect personal information or track you. Your listening habits are yours alone. If you love the app, support development with an optional one-time tip.</p>
 <h3 id="whether-youre">Whether you&rsquo;re:</h3>
 <ul>
 <li>Feeling happy or need to let off steam</li>
@@ -227,7 +227,7 @@ No more guessing what to ask Siri or hunting through search. Just open the app, 
 <p><strong>Fully accessible</strong>
 Comprehensive VoiceOver support ensures everyone can navigate by mood and discover great music.</p>
 <h2 id="pricing-and-privacy">Pricing and Privacy</h2>
-<p>DJ Mood is completely free to use. The app collects zero data — your listening habits are yours alone.</p>
+<p>DJ Mood is completely free to use. The app doesn&rsquo;t collect personal information or track you — your listening habits are yours alone.</p>
 <p>If you love the app, you can support development with an optional one-time tip:</p>
 <ul>
 <li>Feeling Nice: $0.99</li>
@@ -332,52 +332,39 @@ Comprehensive VoiceOver support ensures everyone can navigate by mood and discov
 </div>
 </div>
 ]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/djmood/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/djmood/privacy/</guid><description>DJ Mood Privacy Policy This policy applies to all information collected or submitted on DJ Mood&amp;rsquo;s apps for iPhone, iPad, Mac, Apple TV, and any other devices and platforms.
-Data Collection We do not collect, store, or transmit any personal data.
-DJ Mood operates entirely on your device and does not collect any information about you or your usage of the app. We do not:
-Collect personal information Track your activity Store your data on our servers Share your information with third parties Use analytics or tracking services Apple Music Integration DJ Mood requires access to Apple Music to play playlists.</description><content:encoded><![CDATA[<h1 id="dj-mood-privacy-policy">DJ Mood Privacy Policy</h1>
+Summary DJ Mood does not collect personal information and does not track you.
+What Stays With You Your settings and your Recently Played list stay with you. Recently Played syncs through your own iCloud account, which we cannot see.
+What the App Sends Over the Network Playlist updates: To stay current, the app downloads its playlist list from a server we operate.</description><content:encoded><![CDATA[<h1 id="dj-mood-privacy-policy">DJ Mood Privacy Policy</h1>
 <p>This policy applies to all information collected or submitted on DJ Mood&rsquo;s apps for iPhone, iPad, Mac, Apple TV, and any other devices and platforms.</p>
-<h2 id="data-collection">Data Collection</h2>
-<p><strong>We do not collect, store, or transmit any personal data.</strong></p>
-<p>DJ Mood operates entirely on your device and does not collect any information about you or your usage of the app. We do not:</p>
+<h2 id="summary">Summary</h2>
+<p><strong>DJ Mood does not collect personal information and does not track you.</strong></p>
+<h2 id="what-stays-with-you">What Stays With You</h2>
+<p>Your settings and your Recently Played list stay with you. Recently Played syncs through your own iCloud account, which we cannot see.</p>
+<h2 id="what-the-app-sends-over-the-network">What the App Sends Over the Network</h2>
+<ul>
+<li><strong>Playlist updates:</strong> To stay current, the app downloads its playlist list from a server we operate. Like any web request, this shows your IP address to that server and its hosting provider. It contains no account information or device identifier.</li>
+<li><strong>Tips:</strong> Tips are optional. They are processed by Apple, and we use RevenueCat to handle the purchase. RevenueCat receives an anonymous ID created by the app and the purchase details, along with your IP address as with any web request. We do not receive or store your payment information.</li>
+<li><strong>Apple Music:</strong> Playback and your library are handled by Apple Music under Apple&rsquo;s privacy policy.</li>
+</ul>
+<p>We do not:</p>
 <ul>
 <li>Collect personal information</li>
-<li>Track your activity</li>
-<li>Store your data on our servers</li>
-<li>Share your information with third parties</li>
-<li>Use analytics or tracking services</li>
-</ul>
-<h2 id="apple-music-integration">Apple Music Integration</h2>
-<p>DJ Mood requires access to Apple Music to play playlists. This permission is handled entirely by Apple through MusicKit:</p>
-<ul>
-<li>Your Apple Music authorization is managed by Apple, not by DJ Mood</li>
-<li>Playlist searches and playback are performed using Apple&rsquo;s MusicKit framework</li>
-<li>We do not have access to your Apple Music library data beyond what is necessary to play the playlists you select</li>
-<li>No information about your listening history or preferences is collected or stored by DJ Mood</li>
-</ul>
-<h2 id="tip-jar">Tip Jar</h2>
-<p>DJ Mood offers an optional tip jar for users who wish to support the app&rsquo;s development. All tip jar transactions are processed securely by Apple through the App Store:</p>
-<ul>
-<li>We do not collect or store your payment information</li>
-<li>All purchases are handled by Apple&rsquo;s secure payment system</li>
-<li>We only receive confirmation that a tip was made, not your financial details</li>
+<li>Track your activity or share it for advertising</li>
+<li>Sell your data</li>
+<li>Use advertising or analytics services</li>
 </ul>
 <h2 id="app-intents-and-shortcuts">App Intents and Shortcuts</h2>
-<p>DJ Mood supports Siri, Spotlight, and Shortcuts integration. These features:</p>
-<ul>
-<li>Are processed locally on your device</li>
-<li>Do not send data to our servers</li>
-<li>Follow Apple&rsquo;s privacy standards for App Intents</li>
-</ul>
+<p>DJ Mood supports Siri, Spotlight, and Shortcuts integration. These features are processed locally on your device and follow Apple&rsquo;s privacy standards for App Intents.</p>
 <h2 id="security">Security</h2>
-<p>All network data transfers in the DJ Mood app use HTTPS to keep your information and use of the app secure.</p>
+<p>All network transfers in the DJ Mood app use HTTPS to keep your information and use of the app secure.</p>
 <h2 id="california-online-privacy-protection-act-compliance">California Online Privacy Protection Act Compliance</h2>
-<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway!)</p>
+<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway.)</p>
 <h2 id="childrens-online-privacy-protection-act-compliance">Children&rsquo;s Online Privacy Protection Act Compliance</h2>
-<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since DJ Mood does not collect any data at all, the app is safe for users of all ages who have access to Apple Music.</p>
+<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since DJ Mood does not collect personal information, the app is safe for users of all ages who have access to Apple Music.</p>
 <h2 id="information-for-european-union-customers">Information for European Union Customers</h2>
 <p>Information may be processed, stored, and used outside of the country in which you are located. Data privacy laws vary across jurisdictions, and different laws may be applicable to your data depending on where it is processed, stored, or used.</p>
 <h2 id="your-rights">Your Rights</h2>
-<p>Since DJ Mood does not collect any personal data, there is no data to access, modify, or delete. You maintain complete privacy while using the app.</p>
+<p>Since DJ Mood does not collect personal information, there is no personal data for us to access, modify, or delete. Your Recently Played list can be managed through your iCloud settings.</p>
 <h2 id="your-consent">Your Consent</h2>
 <p>By using our site or apps, you consent to our privacy policy.</p>
 <h2 id="contacting-us">Contacting Us</h2>
@@ -385,6 +372,7 @@ Collect personal information Track your activity Store your data on our servers 
 <h3 id="changes-to-this-policy">Changes to this policy</h3>
 <ul>
 <li>November 27, 2025: First published.</li>
+<li>October 23, 2026: Clarified network use (playlist updates and RevenueCat for tips) and replaced &ldquo;zero data&rdquo; wording with &ldquo;no personal information, no tracking.&rdquo;</li>
 </ul>
 ]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/owl/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/owl/privacy/</guid><description>OWL Privacy Policy This policy applies to all information collected or submitted on OWL&amp;rsquo;s apps for iPhone, iPad, and any other devices and platforms.
 Camera and Photo Library Access OWL requires camera and photo library access to detect and translate characters in images:
