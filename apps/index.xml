@@ -374,70 +374,102 @@ What the App Sends Over the Network Playlist updates: To stay current, the app d
 <li>November 27, 2025: First published.</li>
 <li>October 23, 2026: Clarified network use (playlist updates and RevenueCat for tips) and replaced &ldquo;zero data&rdquo; wording with &ldquo;no personal information, no tracking.&rdquo;</li>
 </ul>
-]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/owl/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/owl/privacy/</guid><description>OWL Privacy Policy This policy applies to all information collected or submitted on OWL&amp;rsquo;s apps for iPhone, iPad, and any other devices and platforms.
-Camera and Photo Library Access OWL requires camera and photo library access to detect and translate characters in images:
-Camera Access: Used for real-time character detection. All processing happens on your device using CoreML. Camera frames are not saved, uploaded, or transmitted. Photo Library Access: Used to analyze images you select.</description><content:encoded><![CDATA[<h1 id="owl-privacy-policy">OWL Privacy Policy</h1>
-<p>This policy applies to all information collected or submitted on OWL&rsquo;s apps for iPhone, iPad, and any other devices and platforms.</p>
-<h2 id="camera-and-photo-library-access">Camera and Photo Library Access</h2>
-<p>OWL requires camera and photo library access to detect and translate characters in images:</p>
+]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/owl/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/owl/privacy/</guid><description>OWL Privacy Policy This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by Mark Powell (&amp;ldquo;I&amp;rdquo;, &amp;ldquo;me&amp;rdquo;). Where the apps differ, this policy says so.
+In short OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me. OWL has no ads and no accounts, and I do not sell your information. OWL does use the internet for some things.</description><content:encoded><![CDATA[<h1 id="owl-privacy-policy">OWL Privacy Policy</h1>
+<p>This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by Mark Powell (&ldquo;I&rdquo;, &ldquo;me&rdquo;). Where the apps differ, this policy says so.</p>
+<h2 id="in-short">In short</h2>
 <ul>
-<li><strong>Camera Access</strong>: Used for real-time character detection. All processing happens on your device using CoreML. Camera frames are not saved, uploaded, or transmitted.</li>
-<li><strong>Photo Library Access</strong>: Used to analyze images you select. Photos are processed locally on your device and never leave your phone.</li>
-<li><strong>On-Device Processing</strong>: All image analysis is performed using Apple&rsquo;s Vision and CoreML frameworks directly on your device. No images are sent to servers or third parties.</li>
+<li>OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.</li>
+<li>OWL has no ads and no accounts, and I do not sell your information.</li>
+<li>OWL does use the internet for some things. It asks my server for the key that unlocks its model, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.</li>
 </ul>
-<h2 id="machine-learning-models">Machine Learning Models</h2>
-<p>OWL uses an on-device model for character detection:</p>
+<h2 id="camera-and-photos">Camera and photos</h2>
+<p><strong>Camera.</strong> OWL uses the camera to find and read fictional alphabets. The camera view is processed on your device.</p>
+<p><strong>Photos you choose.</strong> You can give OWL a picture with the system photo picker or by sharing it to OWL. OWL reads it on your device. OWL does not look through the rest of your library.</p>
+<p><strong>Today&rsquo;s captures.</strong> When you capture a scan, OWL stores the picture, including copies without the glyphs drawn on it, and what it read. These stay on your device and are not backed up. OWL&rsquo;s day ends at 4 AM. OWL removes the previous day&rsquo;s captures the next time it runs after that.</p>
+<p><strong>Saving and sharing.</strong> A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry your location. Pictures from the free version carry an OWL watermark with a link to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.</p>
+<h2 id="memories">Memories</h2>
+<p>Memories keeps the scans that you choose to keep. It holds their pictures, what OWL read, the date and time, the place if you allowed location, your day names and notes, and photos that you add to a day. Adding to Memories needs OWL+.</p>
+<p>I cannot see your memories. They are not stored on my server.</p>
 <ul>
-<li>The ML model is downloaded once during app installation</li>
-<li>All inference (character detection) runs locally on your device</li>
-<li>No detection data is collected, stored, or transmitted</li>
-<li>Your images and detection results remain completely private</li>
+<li><strong>Android:</strong> memories are stored on your phone. They are not included in Google&rsquo;s cloud backup. On Android 12 and later, a phone-to-phone transfer to a new phone can copy them.</li>
+<li><strong>iPhone and iPad:</strong> memories are stored on your device and, if iCloud is on, in your own private iCloud database so that they sync between your devices. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a> applies to iCloud. If you choose items from Apple&rsquo;s Journaling Suggestions, OWL adds only the photos and places that you pick.</li>
 </ul>
-<h2 id="revenuecat-for-subscriptions">RevenueCat for Subscriptions</h2>
-<p>OWL uses RevenueCat to manage subscriptions and in-app purchases:</p>
+<p><strong>Export and import (Android).</strong> You can export your memories as a zip file to a place that you choose. The file includes your pictures, notes, times and places, with their coordinates. It is not encrypted. Anyone who has the file can see where you were, so take care where you keep it or send it.</p>
+<h2 id="location">Location</h2>
+<p>OWL can record where a scan was made. This is optional, and OWL works without it.</p>
 <ul>
-<li>An anonymous user ID is generated for purchase management</li>
-<li>RevenueCat does not track any personal information about you</li>
-<li>No information about what you detect or translate is shared with RevenueCat</li>
-<li>RevenueCat only processes subscription status and purchase receipts</li>
+<li>OWL asks before it uses your location. You can allow precise or approximate location.</li>
+<li>OWL reads your location only while you use the app, when you capture a scan or keep a recent one. It never reads it in the background.</li>
+<li>To name the place, OWL sends the coordinates to the system&rsquo;s place-name service: Google on Android, Apple on iPhone and iPad.</li>
+<li>To show a day&rsquo;s map, the map service receives the area and the places shown: Google Maps on Android, Apple Maps on iPhone and iPad.</li>
+<li>The coordinates and place name are stored with the scan on your device. They are also in your Android export files, and in your iCloud database on iPhone and iPad.</li>
 </ul>
-<p>For more information about RevenueCat&rsquo;s privacy practices, see their <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
-<h2 id="data-collection">Data Collection</h2>
-<p><strong>We do not collect, store, or transmit any personal data or usage information.</strong></p>
-<p>OWL operates entirely on your device and does not collect information about you or your usage of the app. We do not:</p>
-<ul>
-<li>Collect personal information</li>
-<li>Track your activity or what you detect</li>
-<li>Store your photos or detection results on our servers</li>
-<li>Share your information with third parties</li>
-<li>Use analytics or tracking services</li>
-<li>Upload images to the cloud</li>
-</ul>
+<p>You can turn location off in your device&rsquo;s settings. That does not remove places that are already stored. To remove one, delete the scan or the item that has it.</p>
+<h2 id="google-maps">Google Maps</h2>
+<p>OWL for Android uses Google Maps features and content. Your use of them is subject to the <a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener">Google Maps/Google Earth Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, which is part of this policy by reference.</p>
+<p>The Google Maps software in the app sends Google information such as your IP address, device model, Android and software versions, crash reports and identifiers that Google describes as pseudonymous. Google uses it to run and improve its services.</p>
+<h2 id="the-model-key-and-device-checks">The model key and device checks</h2>
+<p>OWL&rsquo;s reading model is built into the app and locked with encryption. To unlock it, OWL asks my server for a key. It does this when you first use OWL and about once a month after that. The request contains no pictures, readings or location. The server first checks that the request comes from a genuine copy of OWL.</p>
+<p><strong>Android.</strong> OWL uses Google&rsquo;s Play Integrity API. Google creates a signed statement about the app and device: the app&rsquo;s name, version and signature, whether it was installed through Google Play, and whether the device passes Google&rsquo;s checks. OWL sends the statement to my server, and my server asks Google to open it. My server does not keep the statement. To limit abuse, it keeps a count of requests for each IP address for up to two days. See the <a href="https://developer.android.com/google/play/integrity/terms" target="_blank" rel="noopener">Play Integrity terms</a>.</p>
+<p><strong>iPhone and iPad.</strong> OWL uses Apple&rsquo;s App Attest. OWL sends my server an attestation from your device. The server stores the public key from it, a counter and the date. They do not contain your name or Apple Account.</p>
+<p>My server runs on Cloudflare, which processes your IP address to deliver the request. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare&rsquo;s privacy policy</a>.</p>
+<h2 id="purchases">Purchases</h2>
+<p>Apple or Google handles payment. I do not receive your card details.</p>
+<p>OWL uses <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> to handle OWL+ purchases. RevenueCat creates a random ID for your installation and receives your purchase history, with technical details such as your app version, device type and operating system. It can estimate your country from your IP address. OWL does not give RevenueCat your name, email address, pictures, readings or location. I use this information to unlock OWL+, to restore purchases and to see how sales are going.</p>
+<p>Google Play&rsquo;s billing software can also send Google diagnostic information about purchases.</p>
+<h2 id="who-receives-information">Who receives information</h2>
+<p>I do not sell your information or share it for advertising. OWL has no analytics or tracking tools of my own. The services below receive the information described above:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apple or Google</td>
+<td>Payment, device checks, place names, maps, iCloud sync (Apple)</td>
+</tr>
+<tr>
+<td>RevenueCat</td>
+<td>Purchases</td>
+</tr>
+<tr>
+<td>Cloudflare</td>
+<td>Hosting my key server</td>
+</tr>
+</tbody>
+</table>
+<p>These services can process information in the United States and other countries. I may also disclose information if the law requires it.</p>
 <h2 id="security">Security</h2>
-<p>All network data transfers in the OWL app (for subscription verification only) use HTTPS to keep your information secure.</p>
-<h2 id="third-party-links-and-content">Third-party links and content</h2>
-<p>OWL is an independent tool for fictional alphabet detection and is not affiliated with or endorsed by any entertainment franchises.</p>
-<h2 id="california-online-privacy-protection-act-compliance">California Online Privacy Protection Act Compliance</h2>
-<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway!)</p>
-<h2 id="childrens-online-privacy-protection-act-compliance">Children&rsquo;s Online Privacy Protection Act Compliance</h2>
-<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since OWL does not collect any data at all, the app is safe for users of all ages.</p>
-<h2 id="information-for-european-union-customers">Information for European Union Customers</h2>
-<p>OWL processes all data locally on your device. No personal information is transmitted to servers. Subscription data processed by RevenueCat may be stored outside of the EU, but this data is limited to anonymous purchase receipts and subscription status.</p>
-<h2 id="your-rights">Your Rights</h2>
-<p>Since OWL does not collect any personal data beyond anonymous subscription management, there is minimal data to access, modify, or delete. You maintain complete privacy while using the app.</p>
-<p>To manage your subscription data:</p>
+<p>OWL connects to my server and to RevenueCat with HTTPS. On your device, your OWL files are in storage that is private to the app. Files that you export, save or share are not protected by OWL.</p>
+<h2 id="how-long-information-is-kept-and-how-to-delete-it">How long information is kept, and how to delete it</h2>
 <ul>
-<li>View and manage subscriptions through the iOS Settings app</li>
-<li>Cancel subscriptions at any time through App Store settings</li>
-<li>Contact us if you need assistance with subscription-related data</li>
+<li><strong>Today&rsquo;s captures:</strong> removed as described above.</li>
+<li><strong>Memories:</strong> until you delete them. Removing the app or clearing its data deletes the copy on that device. On iPhone and iPad, the iCloud copy stays until you delete the memories in OWL or delete OWL&rsquo;s data in your iCloud settings.</li>
+<li><strong>Files you exported, saved or shared:</strong> until you delete them. I cannot delete copies that you gave to others.</li>
+<li><strong>Key server:</strong> the Android request count for up to two days. The iPhone and iPad attestation records are kept until I delete them.</li>
+<li><strong>Purchase records:</strong> kept by RevenueCat, Apple and Google. Email me to ask me to delete your RevenueCat record. Include the order number from your receipt so that I can find it. Apple and Google keep their own records under their own policies.</li>
 </ul>
-<h2 id="your-consent">Your Consent</h2>
-<p>By using our apps, you consent to our privacy policy.</p>
-<h2 id="contacting-us">Contacting Us</h2>
-<p>If you have questions regarding this privacy policy, you may contact us through the App Store or via email. Please note that data management should be done within the iOS Settings app, not via email requests, for security reasons.</p>
-<h3 id="changes-to-this-policy">Changes to this policy</h3>
+<p>Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple account settings.</p>
+<h2 id="your-rights">Your rights</h2>
+<p>Depending on where you live, including the European Union, the United Kingdom and California, you can ask to see, correct or delete personal information about you, or object to how it is used. Email me. I may not be able to find records that are not linked to anything that identifies you. You can also complain to your local data protection authority.</p>
+<h2 id="children">Children</h2>
+<p>OWL is not directed to children under 13, and I do not knowingly collect personal information from them. If you think a child has given me personal information, email me and I will delete it.</p>
+<h2 id="affiliation">Affiliation</h2>
+<p>OWL is an independent app. It is not affiliated with or endorsed by any entertainment franchise.</p>
+<p>Aurebesh is a trademark of Lucasfilm Ltd. and its affiliates. This app is not affiliated with, endorsed by, or sponsored by Lucasfilm Ltd. or the Walt Disney Company.</p>
+<h2 id="changes">Changes</h2>
+<p>I can change this policy. The new version appears on this page with a new date.</p>
+<h2 id="contact">Contact</h2>
+<p>Email <a href="mailto:xeno@decodewithowl.com">xeno@decodewithowl.com</a>.</p>
+<hr>
 <ul>
-<li>December 30, 2024: First published.</li>
+<li>December 14, 2026: added a trademark notice to Affiliation.</li>
+<li>December 10, 2026: added OWL for Android, Memories, location, maps, device checks and purchase details.</li>
+<li>December 30, 2024: first published.</li>
 </ul>
 ]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/viddiva/presskit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/viddiva/presskit/</guid><description>Vid Diva Press Kit TL;DR Vid Diva is an app for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Tell Vid Diva what show you’re into and it can even send a notification when a new episode is ready to be watched.
 What is Vid Diva? Vid Diva is an app for keeping track of everything people want to watch whether that’s an upcoming blockbuster movie or that must-watch TV show that’s all the rage right now.</description><content:encoded><![CDATA[<h1 id="vid-diva-press-kit">Vid Diva Press Kit</h1>
