@@ -105,7 +105,7 @@ Effortless discovery No more guessing what to ask Siri or hunting through search
 </a></p>
 <p><a href="/apps/djmood/privacy">Privacy Policy</a></p>
 <p><a href="/apps/djmood/presskit">Press Kit</a></p>
-]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/owl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/owl/</guid><description>OWL Privacy Policy</description><content:encoded><![CDATA[<h1 class="centered">OWL</h1>
+]]></content:encoded></item><item><title/><link>https://www.drmarkpowell.com/apps/owl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://www.drmarkpowell.com/apps/owl/</guid><description>OWL Privacy Policy | Terms of Use</description><content:encoded><![CDATA[<h1 class="centered">OWL</h1>
 <!--
 [![OWL App Icon](/images/icons/OWLAppIcon.png#center)](https://apps.apple.com/us/app/owl/APPID)
 
@@ -163,7 +163,7 @@ Other translation apps upload your photos to the cloud. OWL processes everything
 
 [![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
 -->
-<p><a href="/apps/owl/privacy">Privacy Policy</a></p>
+<p><a href="/apps/owl/privacy">Privacy Policy</a> | <a href="/apps/owl/terms">Terms of Use</a></p>
 ]]></content:encoded></item><item><title>Tabs with NavigationStacks: Deeper Programmatic Navigation</title><link>https://www.drmarkpowell.com/posts/tabs-with-navigation/</link><pubDate>Sun, 22 Sep 2024 12:00:00 -0700</pubDate><guid>https://www.drmarkpowell.com/posts/tabs-with-navigation/</guid><description>There are some great developer posts about programmatic navigation using NavigationStack with NavigationPath such as this one I recently read by David Bureš. This is great for apps that need navigation depth but not breadth. By breadth, I mean apps whose scope contains categories of screens that require a TabView. If your app can benefit from the breadth of using tabs in addition to navigation stacks that give you the depth, you can still achieve programmatic navigation as well.</description><content:encoded><![CDATA[<p>There are some great developer posts about programmatic navigation using <code>NavigationStack</code> with <code>NavigationPath</code> such as <a href="https://buresdv.substack.com/p/programmatic-navigation-in-swiftui?r=2vioyx&amp;triedRedirect=true" target="_blank" rel="noopener">this one</a> I recently read by David Bureš. This is great for apps that need navigation depth but not breadth. By breadth, I mean apps whose scope contains categories of screens that require a <code>TabView</code>. If your app can benefit from the breadth of using tabs in addition to navigation stacks that give you the depth, you can still achieve programmatic navigation as well.</p>
 <p>If you want to browse or try this example code yourself, the <a href="https://github.com/drmarkpowell/PocketMonsterIndex" target="_blank" rel="noopener">whole project</a> is available (requires iOS 18 or macOS 15 to run).</p>
 <h3 id="catching-all-the-tabs-and-nav-stacks">Catching all the tabs and nav stacks</h3>
